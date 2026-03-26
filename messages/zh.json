@@ -1,0 +1,162 @@
+{
+  "nav": {
+    "who": "关于我",
+    "journey": "成长路径",
+    "work": "我的项目",
+    "connect": "联系我"
+  },
+  "hero": {
+    "greeting": "Hey there, I'm",
+    "name": "朱嘉迪",
+    "tagline": "AI Passionator · Marketer · Investor",
+    "description": "喜欢 build 东西，也喜欢跟大家聊聊、碰碰 idea。在 GTM 和 venture 两头都有些积累，专注于帮早期 AI 创业公司找到真实的增长路径。",
+    "cta": "探索我的作品",
+    "scroll": "向下滚动探索"
+  },
+  "background": {
+    "title": "我的成长路径",
+    "subtitle": "从北京长大的小孩，到创投人和构建者",
+    "timeline": [
+      {
+        "year": "2002",
+        "title": "在北京长大",
+        "desc": "生于北京，在这座快节奏、充满历史感又永不停歇的城市里长大。它塑造了我思考问题的方式。",
+        "tag": "起点"
+      },
+      {
+        "year": "2006",
+        "title": "钢琴 + 圆号",
+        "desc": "开始学钢琴和圆号，认真想过走音乐这条路。后来发现，做产品能满足同样的创作冲动。",
+        "tag": "音乐"
+      },
+      {
+        "year": "2011",
+        "title": "9岁建了第一个网站",
+        "desc": "用最原始的方式 build 了人生第一个自我介绍网站。没有框架，没有设计感——但它跑起来了。",
+        "tag": "第一次 build"
+      },
+      {
+        "year": "2017",
+        "title": "高中 · 商学社社长",
+        "desc": "在高中担任商学社社长，在北京 host 了数百人规模的商赛。第一次真正体验到用一个想法把人聚在一起的感觉。",
+        "tag": "组织者"
+      },
+      {
+        "year": "2020",
+        "title": "武汉大学 · 金工 & 量化",
+        "desc": "从西班牙语转专业至金融工程。深入量化交易领域，做过 CTA 策略、ML 模型和高频交易系统。",
+        "tag": "量化"
+      },
+      {
+        "year": "2024",
+        "title": "Columbia Biz · 进入创投领域",
+        "desc": "接触早期 AI 投资，决定深耕 Venture 赛道。开始用投资人视角看创业——市场规模、创始人信号、时机判断。",
+        "tag": "创投",
+        "sticky": "VC Intern @ Huatai"
+      },
+      {
+        "year": "2025",
+        "title": "创业公司 & 副项目",
+        "desc": "加入早期创业公司，主导增长工作。同时也在做自己的 side project，探索新想法，打磨产品感觉。",
+        "tag": "增长",
+        "sticky": "Growth @ Dokie"
+      },
+      {
+        "year": "2026",
+        "title": "回归 Venture",
+        "desc": "带着 builder 和 marketing 的视角重新回到 VC。经历过两边，对什么让一个团队真正有战斗力、什么会悄悄扼杀早期势头，有了更清晰的判断。这种双重视角，是我想继续打磨的东西。",
+        "tag": "现在"
+      }
+    ],
+    "funFacts": {
+      "title": "关于我的一些事",
+      "keywords": [
+        "☕ 不喝咖啡（最多一杯）",
+        "📸 摄影爱好者",
+        "✈️ 旅行者",
+        "🦉 夜猫子",
+        "🎵 耳机不离身",
+        "🙅 不吃葱"
+      ]
+    },
+    "gallery": {
+      "title": "我的镜头",
+      "subtitle": "那些值得留下来的瞬间"
+    }
+  },
+  "skills": {
+    "title": "一些我想和你分享的作品",
+    "subtitle": "我构建、交付并从中学习的项目",
+    "projects": [
+      {
+        "title": "Fintune",
+        "description": "AI 播客 / 人才市场平台，连接对 AI 和早期创业感兴趣的人。",
+        "tech": ["Dify", "Figma"],
+        "metric": "50+",
+        "metricLabel": "Beta 用户 · 受邀展示于 Silicon Valley 101",
+        "contribution": "Biz + Product",
+        "color": "purple",
+        "link": "https://fin-tune.vercel.app/landing"
+      },
+      {
+        "title": "每日新闻摘要",
+        "description": "基于 n8n 搭建的自动化新闻 workflow，将每天最重要的信息提炼为结构化摘要，无需人工干预，每日自动送达。",
+        "tech": ["n8n", "Python"],
+        "contribution": "创作者",
+        "color": "cyan"
+      },
+      {
+        "title": "AI 营销系统",
+        "description": "基于 Manus 开发，实现 KOL 自动推荐、素材生成及邮件/DM 自动化，将传统营销运营转化为 AI 原生工作流。",
+        "tech": ["Manus", "Python", "Figma"],
+        "contribution": "产品设计师",
+        "color": "pink"
+      },
+      {
+        "title": "Sunset Cafe",
+        "description": "像素风 AI 小游戏，完全用 Claude Code 构建并部署在 Vercel 上。探索 AI 原生游戏创作的可能性。",
+        "tech": ["Claude Code", "Vercel", "Next.js"],
+        "contribution": "独立构建者",
+        "color": "rose",
+        "link": "https://sunset-cafe-umber.vercel.app/"
+      },
+      {
+        "title": "ZI定义 · Zoom In",
+        "description": "播客项目。面向 Gen Z 和 Pre-Founder，探索关于 AI、身份认同与「做一件有意义的事」的新鲜视角。",
+        "tech": ["播客", "Figma"],
+        "contribution": "创始人 & 主播",
+        "color": "purple",
+        "badge": "敬请期待 · 第一期已录制"
+      }
+    ]
+  },
+  "connect": {
+    "title": "一起聊聊",
+    "subtitle": "想聊聊想法、探索合作机会，或者就是想认识一下——随时来找我。",
+    "email": "ruby.jd.37@gmail.com",
+    "emailLabel": "给我发邮件",
+    "availability": "开放合作中",
+    "links": {
+      "github": "https://github.com/ksymino",
+      "linkedin": "https://linkedin.com/in/jiadi-ruby-zhu-jd37",
+      "twitter": "https://twitter.com/yourname"
+    }
+  },
+  "analytics": {
+    "title": "访客数据",
+    "subtitle": "谁来过这里",
+    "visitors": "独立访客",
+    "pageviews": "页面浏览",
+    "countries": "访问国家",
+    "today": "今日",
+    "total": "累计",
+    "powered": "由 Umami 提供 · 无 Cookies · 隐私友好"
+  },
+  "footer": {
+    "made": "Made by Ruby",
+    "by": "",
+    "rights": "版权所有",
+    "switchLang": "English",
+    "switchLangLabel": "切换到英文"
+  }
+}

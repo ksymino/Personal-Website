@@ -1,0 +1,162 @@
+{
+  "nav": {
+    "who": "Who",
+    "journey": "Journey",
+    "work": "Work",
+    "connect": "Connect"
+  },
+  "hero": {
+    "greeting": "Hey there, I'm",
+    "name": "Ruby Zhu",
+    "tagline": "AI Passionator · Marketer · Investor",
+    "description": "I'm a builder at heart who loves getting hands dirty. Passionate about GTM and connecting with creative minds, I bridge the gap between early-stage AI ventures and real-world growth.",
+    "cta": "Explore my work",
+    "scroll": "Scroll to explore"
+  },
+  "background": {
+    "title": "My Journey",
+    "subtitle": "From Beijing kid to venture-backed builder",
+    "timeline": [
+      {
+        "year": "2002",
+        "title": "Growing Up in Beijing",
+        "desc": "Born and raised in Beijing. The city shaped how I think — fast-moving, layered with history, and full of people who never stop hustling.",
+        "tag": "origin"
+      },
+      {
+        "year": "2006",
+        "title": "Piano & French Horn",
+        "desc": "Started learning piano and French horn. Seriously considered a career in music for a while. Turns out building products scratches the same creative itch.",
+        "tag": "music"
+      },
+      {
+        "year": "2011",
+        "title": "First Website at Age 9",
+        "desc": "Built my first personal introduction website with the most primitive tools imaginable. No frameworks, no design sense — but it worked, and I was hooked.",
+        "tag": "first build"
+      },
+      {
+        "year": "2017",
+        "title": "High School · Business Club Lead",
+        "desc": "Took charge of the business club at high school and hosted competitions with hundreds of attendees in Beijing. First real taste of rallying people around an idea.",
+        "tag": "organizer"
+      },
+      {
+        "year": "2020",
+        "title": "Wuhan University · Finance & Quant",
+        "desc": "Switched from Spanish to Financial Engineering. Dove into quantitative trading — built CTA strategies, explored ML models, and touched high-frequency trading systems.",
+        "tag": "quant"
+      },
+      {
+        "year": "2024",
+        "title": "Columbia Biz · Into Venture Capital",
+        "desc": "Got close to early-stage AI investing and decided this is where I want to be. Learned to see startups through an investor's lens — market sizing, founder signal, timing.",
+        "tag": "venture",
+        "sticky": "VC Intern @ Huatai"
+      },
+      {
+        "year": "2025",
+        "title": "Startup & Side Projects",
+        "desc": "Joined an early-stage startup and led growth from the ground up. Also kept building on the side — exploring new ideas and shipping whenever something clicked.",
+        "tag": "growth",
+        "sticky": "Growth @ Dokie"
+      },
+      {
+        "year": "2026",
+        "title": "Back to Venture",
+        "desc": "Returning to venture with a builder's lens. Having lived both sides, I see more clearly what makes a team dangerous early and what quietly kills momentum. That cross-perspective is what I want to keep sharpening.",
+        "tag": "present"
+      }
+    ],
+    "funFacts": {
+      "title": "A Few Things About Me",
+      "keywords": [
+        "☕ No coffee (1 cup max)",
+        "📸 Photographer",
+        "✈️ Traveler",
+        "🦉 Night Owl",
+        "🎵 Music Addict",
+        "🙅 No Scallion"
+      ]
+    },
+    "gallery": {
+      "title": "Through My Lens",
+      "subtitle": "Moments I felt worth keeping"
+    }
+  },
+  "skills": {
+    "title": "Some Works I want to share with you",
+    "subtitle": "Projects I built, shipped, and learned from",
+    "projects": [
+      {
+        "title": "Fintune",
+        "description": "AI podcast & talent marketplace platform. Connects people through shared interests in AI and early-stage ventures.",
+        "tech": ["Dify", "Figma"],
+        "metric": "50+",
+        "metricLabel": "Beta users · Presented @ Silicon Valley 101",
+        "contribution": "Biz + Product",
+        "color": "purple",
+        "link": "https://fin-tune.vercel.app/landing"
+      },
+      {
+        "title": "Daily News Summary",
+        "description": "An automated news pipeline built on n8n. Distills the day's most important stories into a concise, structured digest — delivered daily without manual effort.",
+        "tech": ["n8n", "Python"],
+        "contribution": "Creator",
+        "color": "cyan"
+      },
+      {
+        "title": "AI Marketing System",
+        "description": "Built on Manus. Automates KOL recommendation, creative asset generation, and email/DM outreach — turning manual marketing ops into an AI-native workflow.",
+        "tech": ["Manus", "Python", "Figma"],
+        "contribution": "Product Designer",
+        "color": "pink"
+      },
+      {
+        "title": "Sunset Cafe",
+        "description": "A pixel-art AI mini-game, built entirely with Claude Code and deployed on Vercel. A passion project exploring what AI-native game creation looks like.",
+        "tech": ["Claude Code", "Vercel", "Next.js"],
+        "contribution": "Solo Builder",
+        "color": "rose",
+        "link": "https://sunset-cafe-umber.vercel.app/"
+      },
+      {
+        "title": "Zoom In",
+        "description": "A podcast project targeting Gen Z and pre-founders, exploring fresh perspectives on AI, identity, and what it means to build something that matters.",
+        "tech": ["Podcast", "Figma"],
+        "contribution": "Founder & Host",
+        "color": "purple",
+        "badge": "Coming Soon · Ep.1 recorded"
+      }
+    ]
+  },
+  "connect": {
+    "title": "Let's Connect",
+    "subtitle": "Open to interesting conversations, collaborations, and opportunities.",
+    "email": "ruby.jd.37@gmail.com",
+    "emailLabel": "Drop me a line",
+    "availability": "Open to collaborations",
+    "links": {
+      "github": "https://github.com/ksymino",
+      "linkedin": "https://linkedin.com/in/jiadi-ruby-zhu-jd37",
+      "twitter": "https://twitter.com/yourname"
+    }
+  },
+  "analytics": {
+    "title": "Visitor Vibes",
+    "subtitle": "Who's been stopping by",
+    "visitors": "Unique Visitors",
+    "pageviews": "Page Views",
+    "countries": "Countries",
+    "today": "Today",
+    "total": "All Time",
+    "powered": "Analytics by Umami · No cookies · Privacy friendly"
+  },
+  "footer": {
+    "made": "Made by Ruby",
+    "by": "",
+    "rights": "All rights reserved",
+    "switchLang": "中文",
+    "switchLangLabel": "Switch to Chinese"
+  }
+}
